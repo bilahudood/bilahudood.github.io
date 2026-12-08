@@ -6,7 +6,6 @@
 <title>حصاد لمكافحة الحشرات | HASAD Pest Control</title>
 <meta name="description" content="حصاد لمكافحة الحشرات: مكافحة متكاملة للحشرات والقوارض والنمل الأبيض والتعقيم في المنطقة الشرقية وكل مناطق المملكة. HASAD Pest Control: integrated pest management across Saudi Arabia.">
 <meta name="theme-color" content="#0a3d29">
-<link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -140,6 +139,7 @@ footer{background:var(--g1);color:#9fc59a;text-align:center;padding:26px 5vw;fon
 var I=window.IMG||{};
 document.querySelectorAll('[data-img]').forEach(function(e){e.src=I[e.dataset.img]});
 document.querySelectorAll('[data-bg]').forEach(function(e){e.style.backgroundImage='url('+I[e.dataset.bg]+')'});
+var ic=document.createElement('link');ic.rel='icon';ic.href=I.logo;document.head.appendChild(ic);
 var h=document.querySelector('.hero');
 for(var i=0;i<16;i++){var d=document.createElement('i');d.className='dot';var s=4+Math.random()*10;d.style.cssText='width:'+s+'px;height:'+s+'px;left:'+Math.random()*100+'%;bottom:-20px;animation-duration:'+(9+Math.random()*14)+'s;animation-delay:-'+Math.random()*15+'s';h.appendChild(d)}
 var b=document.body,btn=document.getElementById('lang');
