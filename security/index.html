@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بلا حدود للحراسات الأمنية | Bila Hudood Security Services</title>
+<meta name="description" content="بلا حدود للحراسات الأمنية — حراسات أمنية مرخصة فئة «أ» للمطارات والمنشآت والفعاليات. Bila Hudood Security Services — licensed Category A security guards for airports, facilities and events.">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0e1a2e; --navy2:#14243d; --navy3:#0a1424;
+  --gold:#d4af37; --gold2:#e8c95c; --gold-dim:rgba(212,175,55,.16);
+  --cream:#f6f2e7; --ink:#1b2432; --muted:#5c6675;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+[dir="ltr"] body, body.ltr{font-family:'Oswald','Tajawal',sans-serif}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+section{position:relative}
+
+/* ---------- header ---------- */
+header{position:fixed;inset-inline:0;top:0;z-index:60;transition:background .35s,box-shadow .35s}
+header.solid{background:rgba(10,20,36,.94);box-shadow:0 6px 28px rgba(0,0,0,.35);backdrop-filter:blur(10px)}
+.hbar{display:flex;align-items:center;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:46px;height:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.brand .t1{font-weight:900;font-size:1.12rem;color:#fff;line-height:1.15;white-space:nowrap}
+.brand .t2{font-family:'Oswald',sans-serif;font-size:.66rem;letter-spacing:.22em;color:var(--gold);white-space:nowrap}
+nav{margin-inline-start:auto;display:flex;gap:22px;align-items:center}
+nav a{color:#dfe6f0;font-size:.95rem;font-weight:500;position:relative;padding:4px 0}
+nav a::after{content:"";position:absolute;bottom:-2px;inset-inline-start:0;width:0;height:2px;background:var(--gold);transition:width .3s}
+nav a:hover::after{width:100%}
+.lang{margin-inline-start:6px;background:var(--gold);color:var(--navy);border:none;cursor:pointer;font-family:'Oswald',sans-serif;font-weight:600;font-size:.82rem;letter-spacing:.08em;padding:8px 16px;border-radius:999px;transition:transform .2s,background .2s}
+.lang:hover{background:var(--gold2);transform:translateY(-1px)}
+@media(max-width:920px){nav a{display:none}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url('hero.jpg') center/cover no-repeat;animation:kenburns 22s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,20,36,.62),rgba(10,20,36,.42) 45%,rgba(10,20,36,.88))}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.12)}}
+.hero .inner{padding:120px 22px 80px;max-width:920px}
+.hero .logo-big{width:130px;margin:0 auto 22px;animation:floaty 5s ease-in-out infinite;filter:drop-shadow(0 8px 24px rgba(0,0,0,.5))}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.kicker{display:inline-block;font-family:'Oswald',sans-serif;letter-spacing:.32em;font-size:.78rem;color:var(--gold);border:1px solid rgba(212,175,55,.5);padding:8px 20px;border-radius:999px;margin-bottom:20px;background:rgba(10,20,36,.35)}
+.hero h1{font-size:clamp(2.3rem,6vw,4.2rem);font-weight:900;line-height:1.2;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero h1 span{color:var(--gold)}
+.hero .en{font-family:'Oswald',sans-serif;letter-spacing:.28em;font-size:clamp(.8rem,2vw,1.05rem);color:#e8edf5;margin-top:14px}
+.hero p.lead{margin:22px auto 0;max-width:640px;font-size:1.12rem;line-height:1.9;color:#e6ebf3}
+.badges{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+.badge{background:rgba(14,26,46,.55);border:1px solid rgba(212,175,55,.45);color:#f0e8cf;padding:10px 18px;border-radius:12px;font-size:.92rem;font-weight:700;backdrop-filter:blur(6px)}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:34px;background:var(--gold);color:var(--navy);font-weight:800;font-size:1.05rem;padding:15px 38px;border-radius:999px;box-shadow:0 10px 30px rgba(212,175,55,.35);transition:transform .25s,box-shadow .25s}
+.cta:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(212,175,55,.5)}
+.scrollhint{position:absolute;bottom:26px;inset-inline-start:50%;transform:translateX(-50%);color:rgba(255,255,255,.75);font-size:1.5rem;animation:bob 2s infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+/* ---------- stats ---------- */
+.stats{background:var(--navy);color:#fff;padding:56px 0}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.stat .num{font-family:'Oswald',sans-serif;font-size:clamp(2rem,4.5vw,3rem);font-weight:700;color:var(--gold)}
+.stat .lbl{font-size:.95rem;color:#c9d3e2;margin-top:6px}
+@media(max-width:760px){.stats .grid{grid-template-columns:repeat(2,1fr);gap:28px}}
+
+/* ---------- sections ---------- */
+.sect{padding:88px 0}
+.kick{font-family:'Oswald',sans-serif;letter-spacing:.3em;font-size:.75rem;color:var(--gold);text-transform:uppercase;font-weight:600}
+h2{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:900;color:var(--navy);margin:10px 0 8px;line-height:1.35}
+.rule{width:64px;height:4px;background:var(--gold);border-radius:4px;margin:14px 0 26px}
+.center{text-align:center}
+.center .rule{margin-inline:auto}
+.lead2{color:var(--muted);font-size:1.06rem;line-height:1.95;max-width:760px}
+.center .lead2{margin-inline:auto}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.about-grid .ph{border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(14,26,46,.25);position:relative}
+.about-grid .ph img{transition:transform .6s}
+.about-grid .ph:hover img{transform:scale(1.05)}
+.about-grid .ph::after{content:"";position:absolute;inset:0;border:3px solid var(--gold);border-radius:20px;pointer-events:none;opacity:.85}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+
+/* vision mission */
+.vm{background:var(--navy);color:#fff}
+.vm h2{color:#fff}
+.vm .cards{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:14px}
+.vm .card{background:var(--navy2);border:1px solid rgba(212,175,55,.28);border-radius:18px;padding:34px 30px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.vm .card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.vm .card::before{content:"";position:absolute;top:-40px;inset-inline-end:-40px;width:140px;height:140px;border-radius:50%;background:var(--gold-dim)}
+.vm .card h3{color:var(--gold);font-size:1.3rem;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.vm .card p{color:#d5dcea;line-height:1.95}
+.vm .ico{font-size:1.5rem}
+@media(max-width:760px){.vm .cards{grid-template-columns:1fr}}
+
+/* services */
+.svc .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:16px}
+.svc .card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 14px 40px rgba(14,26,46,.1);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column}
+.svc .card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(14,26,46,.2)}
+.svc .card .img{height:190px;overflow:hidden}
+.svc .card .img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svc .card:hover .img img{transform:scale(1.08)}
+.svc .card .body{padding:24px 22px 28px}
+.svc .card h3{color:var(--navy);font-size:1.22rem;font-weight:800;margin-bottom:4px}
+.svc .card .en{font-family:'Oswald',sans-serif;letter-spacing:.18em;font-size:.68rem;color:var(--gold);text-transform:uppercase}
+.svc .card p{color:var(--muted);line-height:1.9;margin-top:10px;font-size:.98rem}
+@media(max-width:860px){.svc .cards{grid-template-columns:1fr}}
+
+/* aviation tasks */
+.av{background:linear-gradient(180deg,var(--navy3),var(--navy));color:#fff}
+.av h2{color:#fff}
+.av .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.av .item{background:rgba(255,255,255,.05);border:1px solid rgba(212,175,55,.25);border-radius:14px;padding:22px 20px;display:flex;gap:16px;align-items:flex-start;transition:background .3s,transform .3s}
+.av .item:hover{background:rgba(212,175,55,.1);transform:translateY(-4px)}
+.av .n{font-family:'Oswald',sans-serif;font-weight:700;color:var(--navy);background:var(--gold);min-width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.05rem}
+.av .item p{color:#dde4ef;line-height:1.8;font-size:.97rem}
+@media(max-width:920px){.av .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.av .grid{grid-template-columns:1fr}}
+
+/* facility list */
+.fac .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px}
+.fac .item{background:#fff;border-radius:14px;padding:20px 22px;display:flex;gap:14px;align-items:center;box-shadow:0 10px 30px rgba(14,26,46,.08);border-inline-start:4px solid var(--gold);transition:transform .3s}
+.fac .item:hover{transform:translateY(-4px)}
+.fac .chk{color:var(--gold);font-size:1.3rem;font-weight:900}
+.fac .item p{color:var(--ink);font-weight:500;line-height:1.7}
+@media(max-width:760px){.fac .grid{grid-template-columns:1fr}}
+
+/* events band */
+.events{background:url('fleet5.jpg') center/cover fixed;position:relative;color:#fff;text-align:center}
+.events::before{content:"";position:absolute;inset:0;background:rgba(10,20,36,.82)}
+.events .wrap{position:relative;z-index:1}
+.events h2{color:#fff}
+.events .rule{margin-inline:auto}
+.events p{max-width:720px;margin:0 auto;color:#dbe2ee;line-height:2;font-size:1.06rem}
+
+/* fleet */
+.fleet .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.fleet .g{border-radius:16px;overflow:hidden;position:relative;box-shadow:0 14px 36px rgba(14,26,46,.14)}
+.fleet .g img{width:100%;height:250px;object-fit:cover;transition:transform .6s}
+.fleet .g:hover img{transform:scale(1.09)}
+.fleet .g::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,20,36,.55));opacity:0;transition:opacity .4s}
+.fleet .g:hover::after{opacity:1}
+@media(max-width:860px){.fleet .gallery{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.fleet .gallery{grid-template-columns:1fr}.fleet .g img{height:220px}}
+
+/* partners */
+.partners .board{background:#fff;border:2px solid var(--gold);border-radius:18px;padding:14px;box-shadow:0 16px 44px rgba(14,26,46,.1);margin-top:18px}
+.partners .board img{border-radius:10px;width:100%}
+.partners h3{color:var(--navy);font-size:1.25rem;font-weight:800;margin-top:38px;display:flex;align-items:center;gap:12px}
+.partners h3::before{content:"◆";color:var(--gold);font-size:.9rem}
+
+/* licenses */
+.lic{background:var(--navy);color:#fff}
+.lic h2{color:#fff}
+.lic .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:22px}
+.lic .card{background:var(--navy2);border-radius:16px;padding:28px 24px;text-align:center;border:1px solid rgba(212,175,55,.3);transition:transform .3s,border-color .3s}
+.lic .card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.lic .shield{font-size:2rem}
+.lic .card h4{color:var(--gold);font-size:1.1rem;margin:12px 0 4px}
+.lic .card .city{font-family:'Oswald',sans-serif;letter-spacing:.25em;font-size:.7rem;color:#9fb0c8;text-transform:uppercase}
+.lic .card p{color:#cdd7e6;font-size:.92rem;line-height:1.85;margin-top:10px}
+.lic .extra{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.lic .x{background:rgba(212,175,55,.1);border:1px dashed rgba(212,175,55,.5);border-radius:16px;padding:24px;text-align:center}
+.lic .x .big{font-family:'Oswald',sans-serif;font-size:1.6rem;color:var(--gold);font-weight:700}
+.lic .x p{color:#d5dcea;margin-top:8px;font-size:.95rem;line-height:1.8}
+@media(max-width:860px){.lic .cards{grid-template-columns:1fr}.lic .extra{grid-template-columns:1fr}}
+
+/* contact */
+.contact .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.contact .c{background:#fff;border-radius:16px;padding:28px 20px;text-align:center;box-shadow:0 14px 36px rgba(14,26,46,.1);transition:transform .3s;display:block}
+.contact .c:hover{transform:translateY(-6px)}
+.contact .ico{font-size:1.8rem}
+.contact .t{font-weight:800;color:var(--navy);margin-top:10px}
+.contact .v{color:var(--muted);font-size:.95rem;margin-top:6px;direction:ltr;unicode-bidi:plaintext}
+@media(max-width:860px){.contact .cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.contact .cards{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--navy3);color:#c7d2e2;padding:44px 0 30px;text-align:center}
+footer img{width:56px;margin:0 auto 14px}
+footer .f1{font-weight:800;color:#fff;font-size:1.05rem}
+footer .f2{font-family:'Oswald',sans-serif;letter-spacing:.24em;font-size:.68rem;color:var(--gold);margin-top:4px}
+footer .f3{margin-top:16px;font-size:.88rem;color:#8fa0b8}
+
+/* whatsapp float */
+.wa{position:fixed;bottom:22px;inset-inline-end:22px;z-index:70;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.35);transition:transform .25s}
+.wa:hover{transform:scale(1.1)}
+.wa svg{width:30px;height:30px;fill:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap hbar">
+    <a class="brand" href="#top">
+      <img src="logo.png" alt="Bila Hudood shield">
+      <span>
+        <div class="t1" data-ar="بلا حدود للحراسات الأمنية" data-en="Bila Hudood Security">بلا حدود للحراسات الأمنية</div>
+        <div class="t2">BILA HUDOOD SECURITY SERVICES</div>
+      </span>
+    </a>
+    <nav>
+      <a href="#about" data-ar="من نحن" data-en="About">من نحن</a>
+      <a href="#services" data-ar="خدماتنا" data-en="Services">خدماتنا</a>
+      <a href="#aviation" data-ar="أمن الطيران" data-en="Aviation">أمن الطيران</a>
+      <a href="#fleet" data-ar="أسطولنا" data-en="Fleet">أسطولنا</a>
+      <a href="#partners" data-ar="شركاؤنا" data-en="Partners">شركاؤنا</a>
+      <a href="#licenses" data-ar="التراخيص" data-en="Licenses">التراخيص</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+      <button class="lang" id="langBtn">EN</button>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="inner">
+    <img class="logo-big" src="logo.png" alt="Bila Hudood logo">
+    <div class="kicker" data-ar="الملف التعريفي • COMPANY PROFILE" data-en="COMPANY PROFILE • الملف التعريفي">الملف التعريفي • COMPANY PROFILE</div>
+    <h1 data-ar-html='بلا حدود <span>للحراسات الأمنية</span>' data-en-html='BILA HUDOOD <span>SECURITY SERVICES</span>'>بلا حدود <span>للحراسات الأمنية</span></h1>
+    <div class="en">BILA HUDOOD SECURITY SERVICES</div>
+    <p class="lead" data-ar="حاصلة على ترخيص خدمة تأمين وتوفير الحراسات الأمنية رقم 36 فئة «أ»، صادر من وزارة الداخلية – الهيئة العليا للأمن الصناعي. سلامة الأشخاص والممتلكات أولويتنا القصوى." data-en="Holder of security guard services license No. 36, Category A, issued by the Ministry of Interior – High Commission for Industrial Security. Keeping people and property safe is our top priority.">حاصلة على ترخيص خدمة تأمين وتوفير الحراسات الأمنية رقم 36 فئة «أ»، صادر من وزارة الداخلية – الهيئة العليا للأمن الصناعي. سلامة الأشخاص والممتلكات أولويتنا القصوى.</p>
+    <div class="badges">
+      <div class="badge" data-ar="🛡️ ترخيص فئة «أ» رقم 36" data-en="🛡️ Category A License No. 36">🛡️ ترخيص فئة «أ» رقم 36</div>
+      <div class="badge" data-ar="✈️ أمن متخصص للمطارات" data-en="✈️ Specialized airport security">✈️ أمن متخصص للمطارات</div>
+      <div class="badge" data-ar="⭐ خبرة تمتد لخمسة وعشرين عامًا" data-en="⭐ Twenty-five years of experience">⭐ خبرة تمتد لخمسة وعشرين عامًا</div>
+    </div>
+    <a class="cta" href="#contact" data-ar="تواصل معنا" data-en="Get in touch">تواصل معنا</a>
+  </div>
+  <div class="scrollhint">▾</div>
+</section>
+
+<section class="stats">
+  <div class="wrap grid">
+    <div class="stat rv"><div class="num" data-count="25" data-suffix="+">0</div><div class="lbl" data-ar="عامًا من الخبرة" data-en="Years of experience">عامًا من الخبرة</div></div>
+    <div class="stat rv"><div class="num" data-count="3">0</div><div class="lbl" data-ar="مطارات دولية مرخصة" data-en="Licensed international airports">مطارات دولية مرخصة</div></div>
+    <div class="stat rv"><div class="num" data-count="27" data-suffix="+">0</div><div class="lbl" data-ar="شريكًا في الطيران والصناعة" data-en="Aviation &amp; industrial partners">شريكًا في الطيران والصناعة</div></div>
+    <div class="stat rv"><div class="num" data-count="81.62" data-suffix="%" data-dec="2">0</div><div class="lbl" data-ar="نسبة المحتوى المحلي المعتمدة" data-en="Certified local content score">نسبة المحتوى المحلي المعتمدة</div></div>
+  </div>
+</section>
+
+<section class="sect" id="about">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <div class="kick">ABOUT US</div>
+      <h2 data-ar="من نحن" data-en="Who we are">من نحن</h2>
+      <div class="rule"></div>
+      <p class="lead2" data-ar="نهدف إلى بناء شراكات استراتيجية طويلة الأمد مع عملائنا؛ فبفضل مجموعة واسعة من الأنظمة والمنتجات الأمنية، نساعد الشركات على تحقيق أهدافها الأمنية من خلال زيادة إيراداتها، وخفض تكاليف إدارة المخاطر، وحماية الأصول الحيوية، وتحسين مستوى الخدمة المقدمة للعملاء. نمتلك خبرة تمتد لخمسة وعشرين عامًا وتعاملنا مع كبرى الشركات." data-en="Our goal is to develop long-term strategic partnerships with our clients. With a wide range of security systems and products, we help companies reach their security goals by increasing their revenue, reducing risk-management costs, protecting critical assets, and improving service delivery. We have twenty-five years of experience and have dealt with major companies.">نهدف إلى بناء شراكات استراتيجية طويلة الأمد مع عملائنا؛ فبفضل مجموعة واسعة من الأنظمة والمنتجات الأمنية، نساعد الشركات على تحقيق أهدافها الأمنية من خلال زيادة إيراداتها، وخفض تكاليف إدارة المخاطر، وحماية الأصول الحيوية، وتحسين مستوى الخدمة المقدمة للعملاء. نمتلك خبرة تمتد لخمسة وعشرين عامًا وتعاملنا مع كبرى الشركات.</p>
+      <p class="lead2" style="margin-top:16px" data-ar="حراسنا الأمنيون كوادر مدربة تدريبًا عاليًا يعملون في مواقع تتسم بمسؤولية كبيرة؛ فالعديد منهم من العسكريين الحاليين أو السابقين أو من منسوبي جهات إنفاذ القانون، وقد حصلوا جميعًا على التدريب والترخيص اللازمين لأداء مهامهم الأمنية." data-en="Our security guards are highly trained personnel who operate in positions of great responsibility. Many are current or former military and law-enforcement officials, and all have received the requisite training and licensing for their security responsibilities.">حراسنا الأمنيون كوادر مدربة تدريبًا عاليًا يعملون في مواقع تتسم بمسؤولية كبيرة؛ فالعديد منهم من العسكريين الحاليين أو السابقين أو من منسوبي جهات إنفاذ القانون، وقد حصلوا جميعًا على التدريب والترخيص اللازمين لأداء مهامهم الأمنية.</p>
+    </div>
+    <div class="ph rv"><img src="fleet2.jpg" alt="Bila Hudood guard on duty"></div>
+  </div>
+</section>
+
+<section class="sect vm">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="kick">VISION &amp; MISSION</div>
+      <h2 data-ar="رؤيتنا ورسالتنا" data-en="Our vision &amp; mission">رؤيتنا ورسالتنا</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cards">
+      <div class="card rv">
+        <h3><span class="ico">🌍</span> <span data-ar="رؤيتنا" data-en="Our vision">رؤيتنا</span></h3>
+        <p data-ar="أن نكون الشريك الأكثر موثوقية في الخدمات على مستوى العالم." data-en="To be the world's most trusted services partner.">أن نكون الشريك الأكثر موثوقية في الخدمات على مستوى العالم.</p>
+      </div>
+      <div class="card rv">
+        <h3><span class="ico">🎯</span> <span data-ar="رسالتنا" data-en="Our mission">رسالتنا</span></h3>
+        <p data-ar="نقدّم من خلال علاقاتنا غير المسبوقة مع العملاء حلولًا استباقية وتقنيات ذكية متقدمة وخدمات مصممة خصيصًا، تتيح للعملاء التركيز على أعمالهم الأساسية." data-en="Through our unparalleled customer relationships, we provide proactive solutions, cutting-edge smart technology, and tailored services that allow customers to focus on their core business.">نقدّم من خلال علاقاتنا غير المسبوقة مع العملاء حلولًا استباقية وتقنيات ذكية متقدمة وخدمات مصممة خصيصًا، تتيح للعملاء التركيز على أعمالهم الأساسية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect svc" id="services">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="kick">OUR SERVICES</div>
+      <h2 data-ar="خدماتنا" data-en="Our services">خدماتنا</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cards">
+      <div class="card rv">
+        <div class="img"><img src="fleet6.jpg" alt="Airport security"></div>
+        <div class="body">
+          <div class="en">AIRPORT SECURITY</div>
+          <h3 data-ar="أمن المطارات" data-en="Airport security">أمن المطارات</h3>
+          <p data-ar="حراسة أمنية متخصصة للمطارات وخدمات الطيران، بكوادر مدربة على مهام أمن الطيران في الأكاديمية السعودية لأمن المطارات." data-en="Specialized guarding for airports and aviation services by personnel trained in aviation security tasks at the Saudi Academy for Airport Security.">حراسة أمنية متخصصة للمطارات وخدمات الطيران، بكوادر مدربة على مهام أمن الطيران في الأكاديمية السعودية لأمن المطارات.</p>
+        </div>
+      </div>
+      <div class="card rv">
+        <div class="img"><img src="fleet4.jpg" alt="Facility security"></div>
+        <div class="body">
+          <div class="en">FACILITY SECURITY</div>
+          <h3 data-ar="أمن المنشآت" data-en="Facility security">أمن المنشآت</h3>
+          <p data-ar="حماية المنشآت عالية الأهمية، والتحكم في الدخول، والمراقبة الأمنية على مدار فترة العمل." data-en="Protection of high-importance facilities, access control, and security monitoring throughout operations.">حماية المنشآت عالية الأهمية، والتحكم في الدخول، والمراقبة الأمنية على مدار فترة العمل.</p>
+        </div>
+      </div>
+      <div class="card rv">
+        <div class="img"><img src="fleet3.jpg" alt="Event security"></div>
+        <div class="body">
+          <div class="en">EVENT SECURITY</div>
+          <h3 data-ar="أمن الفعاليات" data-en="Event security">أمن الفعاليات</h3>
+          <p data-ar="تأمين الفعاليات الرياضية والحفلات والمؤتمرات والتجمعات الكبرى بخطط أمنية متكاملة." data-en="Securing sports events, concerts, conferences, and major gatherings with complete security plans.">تأمين الفعاليات الرياضية والحفلات والمؤتمرات والتجمعات الكبرى بخطط أمنية متكاملة.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect av" id="aviation">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="kick">AVIATION SECURITY</div>
+      <h2 data-ar="خدمات الأمن الجوي في المطارات" data-en="Aviation security services">خدمات الأمن الجوي في المطارات</h2>
+      <div class="rule"></div>
+      <p class="lead2" style="color:#c9d3e2" data-ar="كوادرنا الأمنية مدربة تدريبًا متخصصًا للعمل في المطارات ومع شركات الطيران، لأداء مهام أمن الطيران المتخصصة التالية:" data-en="Our personnel are specially trained to work at airports and with airlines, performing the following specialized aviation security tasks:">كوادرنا الأمنية مدربة تدريبًا متخصصًا للعمل في المطارات ومع شركات الطيران، لأداء مهام أمن الطيران المتخصصة التالية:</p>
+    </div>
+    <div class="grid">
+      <div class="item rv"><div class="n">1</div><p data-ar="أمن الطائرات" data-en="Security control of aircraft">أمن الطائرات</p></div>
+      <div class="item rv"><div class="n">2</div><p data-ar="التحكم في الوصول إلى الطائرات" data-en="Control of access to aircraft">التحكم في الوصول إلى الطائرات</p></div>
+      <div class="item rv"><div class="n">3</div><p data-ar="أمن الأمتعة" data-en="Security control of baggage">أمن الأمتعة</p></div>
+      <div class="item rv"><div class="n">4</div><p data-ar="أمن الشحن" data-en="Security control of cargo">أمن الشحن</p></div>
+      <div class="item rv"><div class="n">5</div><p data-ar="أمن التموين" data-en="Security control of catering">أمن التموين</p></div>
+      <div class="item rv"><div class="n">6</div><p data-ar="إجراءات البحث والتفتيش الأمني للطائرات" data-en="Aircraft security search procedures">إجراءات البحث والتفتيش الأمني للطائرات</p></div>
+      <div class="item rv"><div class="n">7</div><p data-ar="إجراءات أمنية خاصة للرحلات الدولية المغادرة إلى بعض الدول" data-en="Special security measures for international flights departing to certain countries">إجراءات أمنية خاصة للرحلات الدولية المغادرة إلى بعض الدول</p></div>
+      <div class="item rv"><div class="n">8</div><p data-ar="تفتيش أمني إضافي للموظفين والركاب ومقدمي الخدمات على متن بعض الرحلات" data-en="Additional security screening of staff, passengers, and on-board service providers for some flights">تفتيش أمني إضافي للموظفين والركاب ومقدمي الخدمات على متن بعض الرحلات</p></div>
+      <div class="item rv"><div class="n">9</div><p data-ar="إجراءات إضافية حسب طلب العملاء لتلبية متطلباتهم الأمنية" data-en="Any additional procedures requested by customers to meet their security requirements">إجراءات إضافية حسب طلب العملاء لتلبية متطلباتهم الأمنية</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect fac">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kick">HIGH-IMPORTANCE FACILITIES</div>
+      <h2 data-ar="أمن المنشآت عالية الأهمية" data-en="High-importance facility security">أمن المنشآت عالية الأهمية</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="grid">
+      <div class="item rv"><span class="chk">✦</span><p data-ar="المراقبة الأمنية وحماية المنشآت" data-en="Security monitoring and protection of facilities">المراقبة الأمنية وحماية المنشآت</p></div>
+      <div class="item rv"><span class="chk">✦</span><p data-ar="منع الدخول غير المصرح به" data-en="Preventing unauthorized access">منع الدخول غير المصرح به</p></div>
+      <div class="item rv"><span class="chk">✦</span><p data-ar="إجراءات التفتيش الأمني" data-en="Security inspection procedures">إجراءات التفتيش الأمني</p></div>
+      <div class="item rv"><span class="chk">✦</span><p data-ar="إجراءات الدخول وفق التصاريح الأمنية" data-en="Entry procedures in accordance with security passes">إجراءات الدخول وفق التصاريح الأمنية</p></div>
+      <div class="item rv"><span class="chk">✦</span><p data-ar="متابعة الأوضاع الأمنية طوال فترة العمل" data-en="Monitoring security conditions throughout the work period">متابعة الأوضاع الأمنية طوال فترة العمل</p></div>
+      <div class="item rv"><span class="chk">✦</span><p data-ar="تنفيذ الإجراءات والتدابير الأمنية وفق متطلبات العميل واحتياجاته" data-en="Implementing security procedures and measures according to customer requirements and needs">تنفيذ الإجراءات والتدابير الأمنية وفق متطلبات العميل واحتياجاته</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect events">
+  <div class="wrap rv">
+    <div class="kick">EVENT SECURITY</div>
+    <h2 data-ar="تأمين الفعاليات الكبرى" data-en="Securing major events">تأمين الفعاليات الكبرى</h2>
+    <div class="rule"></div>
+    <p data-ar="يقوم حراس أمن الفعاليات لدينا بدوريات في مواقع الفعاليات للتصدي لأعمال الإرهاب والسرقة وغيرها من الأنشطة غير القانونية، وهم مؤهلون للعمل في الفعاليات الرياضية والحفلات الموسيقية والمؤتمرات والحفلات والتجمعات الكبرى. وبحسب طبيعة الفعالية، يبدأ فريقنا الإعداد قبل أشهر من موعدها لتصميم خطة إدارة أمنية جاهزة للتنفيذ أثناء الفعالية." data-en="Our special event security guards patrol the grounds of event venues to defend against acts of terrorism, theft, and other unlawful activity. They are qualified to operate at sports events, concerts, conferences, parties, and other major gatherings. Depending on the nature of the event, our team starts preparing months in advance to design a security management plan ready to deploy during the event.">يقوم حراس أمن الفعاليات لدينا بدوريات في مواقع الفعاليات للتصدي لأعمال الإرهاب والسرقة وغيرها من الأنشطة غير القانونية، وهم مؤهلون للعمل في الفعاليات الرياضية والحفلات الموسيقية والمؤتمرات والحفلات والتجمعات الكبرى. وبحسب طبيعة الفعالية، يبدأ فريقنا الإعداد قبل أشهر من موعدها لتصميم خطة إدارة أمنية جاهزة للتنفيذ أثناء الفعالية.</p>
+  </div>
+</section>
+
+<section class="sect fleet" id="fleet">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="kick">FLEET &amp; FIELD TEAMS</div>
+      <h2 data-ar="أسطولنا وفريقنا الميداني" data-en="Our fleet &amp; field teams">أسطولنا وفريقنا الميداني</h2>
+      <div class="rule"></div>
+      <p class="lead2" data-ar="سياراتنا وفرقنا تحمل شعار بلا حدود أينما كانت." data-en="Our fleet and teams carry the Bila Hudood shield wherever they serve.">سياراتنا وفرقنا تحمل شعار بلا حدود أينما كانت.</p>
+    </div>
+    <div class="gallery">
+      <div class="g rv"><img src="fleet1.jpg" alt="Bila Hudood patrol vehicle"></div>
+      <div class="g rv"><img src="fleet2.jpg" alt="Bila Hudood guard with sedan"></div>
+      <div class="g rv"><img src="fleet3.jpg" alt="Bila Hudood guard on duty"></div>
+      <div class="g rv"><img src="fleet4.jpg" alt="Access control checkpoint"></div>
+      <div class="g rv"><img src="fleet5.jpg" alt="Cargo security inspection"></div>
+      <div class="g rv"><img src="fleet6.jpg" alt="Baggage screening"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sect partners" id="partners" style="background:var(--cream)">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="kick">OUR PARTNERS</div>
+      <h2 data-ar="شركاؤنا" data-en="Our partners">شركاؤنا</h2>
+      <div class="rule"></div>
+    </div>
+    <h3 class="rv" data-ar="شركاؤنا في الطيران والخدمات اللوجستية" data-en="Our partners in aviation &amp; logistics">شركاؤنا في الطيران والخدمات اللوجستية</h3>
+    <div class="board rv"><img src="partners-aviation.png" alt="Aviation and logistics partners"></div>
+    <h3 class="rv" data-ar="شركاؤنا في القطاعات الصناعية والتجارية" data-en="Our partners in industrial &amp; corporate sectors">شركاؤنا في القطاعات الصناعية والتجارية</h3>
+    <div class="board rv"><img src="partners-industrial.png" alt="Industrial and corporate partners"></div>
+  </div>
+</section>
+
+<section class="sect lic" id="licenses">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="kick">LICENSES &amp; CERTIFICATIONS</div>
+      <h2 data-ar="التراخيص والشهادات" data-en="Licenses &amp; certifications">التراخيص والشهادات</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cards">
+      <div class="card rv">
+        <div class="shield">🛡️</div>
+        <h4 data-ar="مطار الملك خالد الدولي" data-en="King Khalid International Airport">مطار الملك خالد الدولي</h4>
+        <div class="city">RIYADH</div>
+        <p data-ar="ترخيص أمني من الهيئة العامة للطيران المدني لتقديم الحراسات الأمنية بالمطار." data-en="GACA security license to provide security guard services at the airport.">ترخيص أمني من الهيئة العامة للطيران المدني لتقديم الحراسات الأمنية بالمطار.</p>
+      </div>
+      <div class="card rv">
+        <div class="shield">🛡️</div>
+        <h4 data-ar="مطار الملك عبد العزيز الدولي" data-en="King Abdulaziz International Airport">مطار الملك عبد العزيز الدولي</h4>
+        <div class="city">JEDDAH</div>
+        <p data-ar="ترخيص أمني من الهيئة العامة للطيران المدني لتقديم الحراسات الأمنية بالمطار." data-en="GACA security license to provide security guard services at the airport.">ترخيص أمني من الهيئة العامة للطيران المدني لتقديم الحراسات الأمنية بالمطار.</p>
+      </div>
+      <div class="card rv">
+        <div class="shield">🛡️</div>
+        <h4 data-ar="مطار الملك فهد الدولي" data-en="King Fahd International Airport">مطار الملك فهد الدولي</h4>
+        <div class="city">DAMMAM</div>
+        <p data-ar="ترخيص أمني من الهيئة العامة للطيران المدني لتقديم الحراسات الأمنية بالمطار." data-en="GACA security license to provide security guard services at the airport.">ترخيص أمني من الهيئة العامة للطيران المدني لتقديم الحراسات الأمنية بالمطار.</p>
+      </div>
+    </div>
+    <div class="extra">
+      <div class="x rv">
+        <div class="big">2050034082</div>
+        <p data-ar="سجل تجاري معتمد" data-en="Certified commercial registration">سجل تجاري معتمد</p>
+      </div>
+      <div class="x rv">
+        <div class="big">81.62%</div>
+        <p data-ar="نسبة المحتوى المحلي بشهادة هيئة المحتوى المحلي والمشتريات الحكومية" data-en="Local content score certified by the Local Content &amp; Government Procurement Authority">نسبة المحتوى المحلي بشهادة هيئة المحتوى المحلي والمشتريات الحكومية</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect contact" id="contact">
+  <div class="wrap">
+    <div class="center rv">
+      <div class="kick">CONTACT</div>
+      <h2 data-ar="تواصل معنا" data-en="Get in touch">تواصل معنا</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="cards">
+      <a class="c rv" href="tel:+966566908090">
+        <div class="ico">✆</div>
+        <div class="t" data-ar="الهاتف" data-en="Phone">الهاتف</div>
+        <div class="v">00966 56 690 8090</div>
+      </a>
+      <a class="c rv" href="mailto:GM@BILAHUDOODGROUP.COM">
+        <div class="ico">✉</div>
+        <div class="t" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</div>
+        <div class="v">GM@BILAHUDOODGROUP.COM</div>
+      </a>
+      <a class="c rv" href="https://www.bilahudoodgroup.com" target="_blank" rel="noopener">
+        <div class="ico">◈</div>
+        <div class="t" data-ar="الموقع" data-en="Website">الموقع</div>
+        <div class="v">www.bilahudoodgroup.com</div>
+      </a>
+      <div class="c rv">
+        <div class="ico">◎</div>
+        <div class="t" data-ar="المواقع" data-en="Locations">المواقع</div>
+        <div class="v" data-ar="الدمام – جدة" data-en="Dammam – Jeddah">الدمام – جدة</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="logo.png" alt="Bila Hudood shield">
+    <div class="f1" data-ar="بلا حدود للحراسات الأمنية" data-en="Bila Hudood Security Services">بلا حدود للحراسات الأمنية</div>
+    <div class="f2">BILA HUDOOD SECURITY SERVICES</div>
+    <div class="f3" data-ar="شكرًا لثقتكم — سلامة الأشخاص والممتلكات أولويتنا القصوى" data-en="Thank you for your trust — keeping people and property safe is our top priority">شكرًا لثقتكم — سلامة الأشخاص والممتلكات أولويتنا القصوى</div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/966566908090" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.6.8 5 2.3 7L4 29l7.2-2.2c1.9 1 3.5 1.5 4.8 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-1.4 0-3-.4-4.6-1.3l-.5-.3-4.3 1.3 1.3-4.1-.3-.5C6.2 18.4 5.5 16.7 5.5 15 5.5 9.2 10.2 4.5 16 4.5S26.5 9.2 26.5 15 21.8 25 16 25zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+// header solidity
+const hdr = document.getElementById('hdr');
+addEventListener('scroll', () => hdr.classList.toggle('solid', scrollY > 40), {passive:true});
+hdr.classList.toggle('solid', scrollY > 40);
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); }
+}), {threshold:.12});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+// animated counters
+const cio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target, target = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec||0), suf = el.dataset.suffix||'';
+  cio.unobserve(el);
+  const t0 = performance.now(), dur = 1600;
+  (function tick(t){
+    const p = Math.min((t - t0)/dur, 1), eased = 1 - Math.pow(1-p, 3);
+    el.textContent = (target*eased).toFixed(dec) + suf;
+    if (p < 1) requestAnimationFrame(tick);
+  })(t0);
+}), {threshold:.5});
+document.querySelectorAll('.stat .num').forEach(el => cio.observe(el));
+
+// language toggle
+const btn = document.getElementById('langBtn');
+let lang = 'ar';
+btn.addEventListener('click', () => {
+  lang = lang === 'ar' ? 'en' : 'ar';
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+  document.body.classList.toggle('ltr', lang === 'en');
+  btn.textContent = lang === 'ar' ? 'EN' : 'عربي';
+  document.querySelectorAll('[data-ar]').forEach(el => {
+    const v = el.dataset[lang]; if (v != null) el.textContent = v;
+  });
+  document.querySelectorAll('[data-ar-html]').forEach(el => {
+    const v = lang === 'ar' ? el.dataset.arHtml : el.dataset.enHtml;
+    if (v != null) el.innerHTML = v;
+  });
+  document.title = lang === 'ar'
+    ? 'بلا حدود للحراسات الأمنية | Bila Hudood Security Services'
+    : 'Bila Hudood Security Services | بلا حدود للحراسات الأمنية';
+});
+</script>
+</body>
+</html>
