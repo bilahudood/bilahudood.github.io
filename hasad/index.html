@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حصاد لمكافحة الحشرات | HASAD Pest Control</title>
+<meta name="description" content="حصاد لمكافحة الحشرات: مكافحة متكاملة للحشرات والقوارض والنمل الأبيض والتعقيم في المنطقة الشرقية وكل مناطق المملكة. HASAD Pest Control: integrated pest management across Saudi Arabia.">
+<meta name="theme-color" content="#0a3d29">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--g1:#06281b;--g2:#0a3d29;--g3:#11663f;--lime:#8fe05a;--cream:#f4f8f1;--ink:#12261c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,Tahoma,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;overflow-x:hidden}
+.en{display:none} body.en .en{display:inline} body.en .ar{display:none}
+img{max-width:100%;display:block}
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 5vw;background:rgba(6,40,27,.82);backdrop-filter:blur(10px)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+.brand img{height:42px;width:auto}
+nav{display:flex;gap:22px} nav a{color:#dff3d6;text-decoration:none;font-size:15px;font-weight:600} nav a:hover{color:var(--lime)}
+.lang{background:var(--lime);color:var(--g1);border:0;padding:7px 16px;border-radius:30px;font:800 14px Cairo,sans-serif;cursor:pointer}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;background:var(--g1);overflow:hidden;padding:110px 5vw 70px}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.38;animation:kb 22s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(6,40,27,.95),rgba(10,61,41,.55))}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.16)}}
+.hero .in{position:relative;z-index:2;max-width:1150px;margin:auto;width:100%;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,68px);line-height:1.2;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--lime)}
+.hero p{font-size:clamp(16px,2vw,21px);margin:18px 0 28px;color:#d4ecca;max-width:560px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 28px;border-radius:40px;font-weight:800;text-decoration:none;font-size:17px;transition:.3s}
+.b1{background:var(--lime);color:var(--g1)} .b1:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(143,224,90,.4)}
+.b2{border:2px solid var(--lime);color:#fff} .b2:hover{background:rgba(143,224,90,.15)}
+.badge{position:relative;display:flex;justify-content:center}
+.badge .ring{width:min(360px,80vw);aspect-ratio:1;border-radius:50%;overflow:hidden;border:6px solid var(--lime);box-shadow:0 0 0 14px rgba(143,224,90,.15),0 30px 70px rgba(0,0,0,.5);animation:fl 6s ease-in-out infinite}
+.badge .ring img{width:100%;height:100%;object-fit:cover}
+.badge .lg{position:absolute;bottom:-18px;background:var(--g2);border:2px solid var(--lime);border-radius:20px;padding:10px 16px;animation:fl 5s ease-in-out infinite reverse}
+.badge .lg img{height:58px}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.dot{position:absolute;border-radius:50%;background:var(--lime);opacity:.35;animation:rise linear infinite;z-index:1}
+@keyframes rise{from{transform:translateY(0)}to{transform:translateY(-110vh)}}
+section{padding:84px 5vw} .wrap{max-width:1150px;margin:auto}
+h2{font-size:clamp(28px,4vw,42px);color:var(--g2);font-weight:800;margin-bottom:10px}
+h2::after{content:"";display:block;width:70px;height:5px;border-radius:4px;background:var(--lime);margin-top:8px}
+.sub{color:#3d5a49;max-width:700px;margin-bottom:34px}
+.stats{background:var(--g2);color:#fff;padding:46px 5vw}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font-size:clamp(34px,5vw,58px);color:var(--lime);font-weight:800;line-height:1.1}
+.stats span{color:#cfe8c5;font-size:15px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about img{border-radius:24px;box-shadow:0 20px 50px rgba(10,61,41,.25)}
+.steps{list-style:none;margin-top:22px;display:grid;gap:10px}
+.steps li{display:flex;gap:14px;align-items:center;background:#fff;padding:10px 14px;border-radius:14px;box-shadow:0 4px 14px rgba(10,61,41,.08)}
+.steps b{flex:none;width:34px;height:34px;border-radius:50%;background:var(--g3);color:#fff;display:grid;place-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:26px}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(10,61,41,.12);transition:.4s}
+.card:hover{transform:translateY(-8px);box-shadow:0 20px 44px rgba(10,61,41,.25)}
+.card .ph{height:210px;overflow:hidden;background:var(--g2)} .card .ph img{width:100%;height:100%;object-fit:cover;transition:.6s} .card:hover .ph img{transform:scale(1.1)}
+.cb{padding:20px} .cb h3{color:var(--g2);margin-bottom:6px;font-size:20px} .cb p{font-size:15px;color:#3d5a49}
+.dark{background:linear-gradient(160deg,var(--g1),var(--g3));color:#fff} .dark h2{color:#fff} .dark .sub{color:#cfe8c5}
+.whys{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.why{background:rgba(255,255,255,.08);border:1px solid rgba(143,224,90,.3);border-radius:20px;padding:26px;transition:.3s} .why:hover{background:rgba(255,255,255,.15);transform:translateY(-6px)}
+.why .ic{font-size:34px} .why h4{margin:8px 0 4px;color:var(--lime)} .why p{font-size:15px;color:#d4ecca}
+.team{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 20px 50px rgba(10,61,41,.3)} .team img{width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:12px} .chip{background:#fff;border:2px solid var(--g3);color:var(--g2);padding:8px 20px;border-radius:30px;font-weight:700;transition:.3s} .chip:hover{background:var(--g3);color:#fff}
+.brands{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px} .brands span{background:rgba(255,255,255,.1);padding:6px 16px;border-radius:10px;color:#fff;font-weight:600;font-size:14px;direction:ltr}
+.guar{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center} .guar img{max-width:320px;margin:auto;animation:fl 6s ease-in-out infinite}
+.contact{text-align:center} .contact .big{display:block;font-size:clamp(28px,5vw,48px);font-weight:800;color:var(--lime);text-decoration:none;direction:ltr;margin:12px 0}
+.contact p{color:#d4ecca}
+footer{background:var(--g1);color:#9fc59a;text-align:center;padding:26px 5vw;font-size:14px} footer a{color:var(--lime)}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s} .reveal.show{opacity:1;transform:none}
+.wa{position:fixed;bottom:18px;inset-inline-start:18px;z-index:60;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:28px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.35);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 20px rgba(37,211,102,0)}}
+@media(max-width:820px){nav{display:none}.hero .in,.about,.guar{grid-template-columns:1fr}.badge{order:-1}.stats .wrap{grid-template-columns:repeat(2,1fr)}section{padding:60px 5vw}.brand span{font-size:15px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top"><img data-img="logo" alt="HASAD"><span><span class="ar">حصاد</span><span class="en">HASAD</span></span></a>
+<nav><a href="#about"><span class="ar">من نحن</span><span class="en">About</span></a><a href="#services"><span class="ar">خدماتنا</span><span class="en">Services</span></a><a href="#why"><span class="ar">لماذا حصاد</span><span class="en">Why HASAD</span></a><a href="#sectors"><span class="ar">القطاعات</span><span class="en">Sectors</span></a><a href="#contact"><span class="ar">اتصل بنا</span><span class="en">Contact</span></a></nav>
+<button class="lang" id="lang" aria-label="language">EN</button>
+</header>
+<section class="hero" id="top">
+<div class="bg" data-bg="hero2"></div>
+<div class="in">
+<div>
+<h1><span class="ar">ارتاح ولا تحتار،<br>وخلي <em>حصاد</em> هي الاختيار</span><span class="en">Relax.<br>Choose <em>HASAD</em>.</span></h1>
+<p><span class="ar">شركة حصاد لمكافحة الحشرات: مكافحة متكاملة للآفات بمعدات حديثة ومبيدات آمنة وفريق متخصص. رؤيتنا: حياة بدون حشرات أو آفات.</span><span class="en">HASAD Pest Control: integrated pest management with modern equipment, safe products and a specialist team. Our vision: a life without insects or pests.</span></p>
+<div class="btns"><a class="btn b1" href="tel:+966536594437"><span class="ar">اتصل الآن</span><span class="en">Call now</span></a><a class="btn b2" href="https://wa.me/966536594437"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a></div>
+</div>
+<div class="badge"><div class="ring"><img data-img="sprayer" alt=""></div><div class="lg"><img data-img="logo" alt="HASAD"></div></div>
+</div>
+</section>
+<div class="stats"><div class="wrap">
+<div><b data-n="63">0</b><span><span class="ar">قطاعاً تستهدفها خدماتنا</span><span class="en">Sectors served</span></span></div>
+<div><b data-n="1000">0</b><span><span class="ar">عميل يثقون بنا</span><span class="en">Trusted clients</span></span></div>
+<div><b data-n="50">0</b><span><span class="ar">متخصص في فريق العمل</span><span class="en">Professionals on our team</span></span></div>
+<div><b>KSA</b><span><span class="ar">تغطية جميع مناطق المملكة</span><span class="en">Coverage across the Kingdom</span></span></div>
+</div></div>
+<section id="about"><div class="wrap about">
+<div class="reveal"><h2><span class="ar">من نحن</span><span class="en">About Us</span></h2>
+<p><span class="ar">نفتخر في حصاد بريادتنا في مكافحة الحشرات والآفات، وخبرتنا الواسعة تضمن لك خدمة بأعلى جودة وبأقل التكاليف، للأفراد والمؤسسات. نعمل بأحدث أنظمة الإدارة المتكاملة للآفات (IPM) ومبيدات آمنة وصديقة للبيئة ومطهرات فعّالة.</span><span class="en">At HASAD we take pride in our leadership in pest and insect control. Our experience guarantees top-quality service at the lowest cost, for individuals and organizations. We work with Integrated Pest Management (IPM), safe eco-friendly pesticides and effective disinfectants.</span></p>
+<ol class="steps"><li class="reveal"><b>1</b><span><span class="ar">تقييم شامل للموقع</span><span class="en">Full site assessment</span></span></li><li class="reveal"><b>2</b><span><span class="ar">تحليل نوع الآفة وأماكن تكاثرها</span><span class="en">Identify the pest and breeding places</span></span></li><li class="reveal"><b>3</b><span><span class="ar">خطة مكافحة مخصصة لكل حالة</span><span class="en">A control plan made for each case</span></span></li><li class="reveal"><b>4</b><span><span class="ar">تنفيذ بمعدات ومبيدات آمنة</span><span class="en">Treatment with safe equipment and products</span></span></li><li class="reveal"><b>5</b><span><span class="ar">متابعة دورية وتقييم النتائج</span><span class="en">Follow-up visits and results review</span></span></li></ol></div>
+<div class="reveal"><img data-img="window" alt="" style="max-height:560px;margin:auto"></div>
+</div></section>
+<section id="services" style="background:#e8f2e3"><div class="wrap">
+<h2 class="reveal"><span class="ar">خدماتنا</span><span class="en">Our Services</span></h2>
+<p class="sub reveal"><span class="ar">حلول كاملة لكل أنواع الآفات في المنازل والمنشآت.</span><span class="en">Complete solutions for every kind of pest in homes and businesses.</span></p>
+<div class="grid"><article class="card reveal"><div class="ph"><img data-img="sprayer" alt=""></div><div class="cb"><h3><span class="ar">مكافحة الحشرات الزاحفة</span><span class="en">Crawling Insects Control</span></h3><p><span class="ar">معالجة سطحية، طعوم، مصائد لاصقة وضوئية، ومنظمات نمو للقضاء على الصراصير والنمل والذباب وغيرها.</span><span class="en">Residual coatings, bait stations, sticky and light traps and growth regulators against roaches, ants, flies and more.</span></p></div></article><article class="card reveal"><div class="ph"><img data-img="rat" alt=""></div><div class="cb"><h3><span class="ar">مكافحة القوارض</span><span class="en">Rodent Control</span></h3><p><span class="ar">محطات طعوم، مصائد حية ولاصقة وكهربائية، ومصائد فيرومون لحماية منشأتك.</span><span class="en">Bait stations, live, sticky and electric traps and pheromone traps to protect your premises.</span></p></div></article><article class="card reveal"><div class="ph"><img data-img="suit" alt=""></div><div class="cb"><h3><span class="ar">الطيور والخفافيش والآفات السامة</span><span class="en">Birds, Bats & Venomous Pests</span></h3><p><span class="ar">حلول آمنة للتعامل مع الطيور والخفافيش والثعابين والعقارب بالتبخير والمصائد والإمساك الحر.</span><span class="en">Safe solutions for birds, bats, snakes and scorpions: fumigation, traps and live capture.</span></p></div></article><article class="card reveal"><div class="ph"><img data-img="bedbug" alt=""></div><div class="cb"><h3><span class="ar">النمل الأبيض والبق</span><span class="en">Termites & Bed Bugs</span></h3><p><span class="ar">معالجة قبل البناء وبعده، رش مباشر وحقن، وبرامج صيانة وقائية تحمي المبنى.</span><span class="en">Pre- and post-construction treatment, direct spraying and injection, and preventive maintenance programs.</span></p></div></article><article class="card reveal"><div class="ph"><img data-img="hero2" alt=""></div><div class="cb"><h3><span class="ar">التعقيم والتطهير</span><span class="en">Sanitization & Disinfection</span></h3><p><span class="ar">تعقيم كيميائي بمطهرات معتمدة وتعقيم بالأوزون بدون متبقيات، آمن على الأفراد والبيئة.</span><span class="en">Chemical sanitization with approved disinfectants and ozone sanitization with no residue, safe for people and the environment.</span></p></div></article><article class="card reveal"><div class="ph"><img data-img="lab" alt=""></div><div class="cb"><h3><span class="ar">برنامج المكافحة المتكاملة IPM</span><span class="en">Integrated Pest Management</span></h3><p><span class="ar">مراقبة وتسجيل، حفظ السجلات، توكيد الجودة وتقييم مستمر للبرنامج.</span><span class="en">Monitoring and recording, records keeping, quality assurance and continuous program evaluation.</span></p></div></article></div></div></section>
+<section class="dark" id="why"><div class="wrap">
+<h2 class="reveal"><span class="ar">لماذا حصاد؟</span><span class="en">Why HASAD?</span></h2>
+<p class="sub reveal"><span class="ar">مبيداتنا ومطهراتنا آمنة على الصحة العامة ومن شركات عالمية.</span><span class="en">Our pesticides and sterilants are public-health safe and sourced from leading global manufacturers.</span></p>
+<div class="whys"><div class="why reveal"><div class="ic">🧪</div><h4><span class="ar">الخبرة والاحترافية</span><span class="en">Experience & Professionalism</span></h4><p><span class="ar">فريق ذو خبرة واسعة يعمل بمهنية لأفضل النتائج.</span><span class="en">An experienced team working with a high level of professionalism.</span></p></div><div class="why reveal"><div class="ic">⚙️</div><h4><span class="ar">تقنيات متطورة</span><span class="en">Advanced Technologies</span></h4><p><span class="ar">أحدث التقنيات والمعدات لعلاج فعّال وسلامة للبيئة.</span><span class="en">Cutting-edge technology and equipment for effective, environmentally safe treatment.</span></p></div><div class="why reveal"><div class="ic">🛡️</div><h4><span class="ar">أعلى معايير السلامة والجودة</span><span class="en">Highest Safety & Quality</span></h4><p><span class="ar">مبيدات ومطهرات آمنة على الصحة العامة ومن شركات عالمية.</span><span class="en">Public-health-safe pesticides and sterilants from leading global manufacturers.</span></p></div><div class="why reveal"><div class="ic">📋</div><h4><span class="ar">ضمان وتقارير</span><span class="en">Guarantee & Reporting</span></h4><p><span class="ar">فحوصات دورية وجدولة زيارات دون تعارض مع أعمالكم.</span><span class="en">Periodic inspections and visit scheduling without disrupting your work.</span></p></div></div>
+<div class="brands reveal"><span>Syngenta</span><span>Bayer</span><span>Babolna Bio</span><span>Zapi</span><span>Elanco</span><span>Nippon Kayaku</span><span>PelGar</span><span>Valent BioSciences</span></div>
+</div></section>
+<section><div class="wrap guar">
+<div class="reveal"><img data-img="shield" alt=""></div>
+<div class="reveal"><h2><span class="ar">ضماناتنا</span><span class="en">Our Guarantee</span></h2>
+<p><span class="ar">التزامنا بالنتائج: ضمان الجودة طوال فترة التعاقد، مبيدات فعالة يتم تدويرها لمنع مقاومة الآفات، وفحوصات دورية للتأكد من فعالية المكافحة.</span><span class="en">Our commitment to results: quality assurance throughout the contract, effective pesticides rotated to prevent resistance, and periodic inspections to verify effectiveness.</span></p></div>
+</div></section>
+<section id="sectors" style="background:#e8f2e3"><div class="wrap">
+<h2 class="reveal"><span class="ar">القطاعات التي نخدمها</span><span class="en">Sectors We Serve</span></h2><br>
+<div class="chips"><span class="chip reveal"><span class="ar">الفنادق</span><span class="en">Hotels</span></span><span class="chip reveal"><span class="ar">المطاعم</span><span class="en">Restaurants</span></span><span class="chip reveal"><span class="ar">السكني والفلل</span><span class="en">Homes & Villas</span></span><span class="chip reveal"><span class="ar">القطاع الطبي</span><span class="en">Medical</span></span><span class="chip reveal"><span class="ar">التعليم</span><span class="en">Education</span></span><span class="chip reveal"><span class="ar">الجهات الحكومية</span><span class="en">Government</span></span><span class="chip reveal"><span class="ar">الغذاء</span><span class="en">Food</span></span><span class="chip reveal"><span class="ar">المعارض</span><span class="en">Exhibitions</span></span><span class="chip reveal"><span class="ar">الرياضة</span><span class="en">Sports</span></span><span class="chip reveal"><span class="ar">التجميل</span><span class="en">Beauty</span></span></div><br><br>
+<div class="team reveal"><img data-img="team" alt=""></div>
+</div></section>
+<section class="dark contact" id="contact"><div class="wrap">
+<h2 style="display:inline-block" class="reveal"><span class="ar">تواصل معنا</span><span class="en">Contact Us</span></h2>
+<a class="big reveal" href="tel:+966536594437">+966 53 659 4437</a>
+<p class="reveal"><span class="ar">الساحل، حي الحجر، الظهران، المملكة العربية السعودية</span><span class="en">Al Sahil, Hajr District, Dhahran, KSA</span></p>
+<p class="reveal" style="margin:6px 0 22px"><span class="ar">ص.ب 5296، الرمز البريدي 34253</span><span class="en">P.O. Box 5296, Zip 34253</span></p>
+<div class="btns" style="justify-content:center"><a class="btn b1" href="tel:+966536594437"><span class="ar">اتصل الآن</span><span class="en">Call now</span></a><a class="btn b2" href="https://wa.me/966536594437"><span class="ar">واتساب</span><span class="en">WhatsApp</span></a><a class="btn b2" href="https://hasad-sa.com" rel="noopener">hasad-sa.com</a></div>
+</div></section>
+<footer><span class="ar">حصاد لمكافحة الحشرات. جميع الحقوق محفوظة.</span><span class="en">HASAD Pest Control. All rights reserved.</span></footer>
+<a class="wa" href="https://wa.me/966536594437" aria-label="WhatsApp">&#9742;</a>
+<script src="d1.js"></script><script src="d2.js"></script>
+<script>
+(function(){
+var I=window.IMG||{};
+document.querySelectorAll('[data-img]').forEach(function(e){e.src=I[e.dataset.img]});
+document.querySelectorAll('[data-bg]').forEach(function(e){e.style.backgroundImage='url('+I[e.dataset.bg]+')'});
+var ic=document.createElement('link');ic.rel='icon';ic.href=I.logo;document.head.appendChild(ic);
+var h=document.querySelector('.hero');
+for(var i=0;i<16;i++){var d=document.createElement('i');d.className='dot';var s=4+Math.random()*10;d.style.cssText='width:'+s+'px;height:'+s+'px;left:'+Math.random()*100+'%;bottom:-20px;animation-duration:'+(9+Math.random()*14)+'s;animation-delay:-'+Math.random()*15+'s';h.appendChild(d)}
+var b=document.body,btn=document.getElementById('lang');
+btn.onclick=function(){var en=b.classList.toggle('en');document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';btn.textContent=en?'عربي':'EN';document.title=en?'HASAD Pest Control':'حصاد لمكافحة الحشرات'};
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(e){io.observe(e)});
+var co=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;co.unobserve(x.target);var n=+x.target.dataset.n,t0=null;function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/1600,1);x.target.textContent=Math.floor(n*p)+'+';if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)})});
+document.querySelectorAll('[data-n]').forEach(function(e){co.observe(e)});
+})();
+</script>
+</body></html>
